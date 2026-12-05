@@ -1,7 +1,7 @@
 {
   "Name": "2026 Cheer Competition",
   "Date": "2026-11-01",
-  "Message": "Competition Sunday. Good luck to all teams!",
+  "Message": "🏆 Cheer Competition is over. Congratulations to the winners! 🏆",
   "Information": "Real-time schedule below. 🚦Performance doors only open for entry & exit during breaks🚦.",
   "DoorsOpen": "9:15AM",
   "MoreInfo": "https://www.bayareafootballleague.org/cheer-competition",
@@ -11,7 +11,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:00AM",
       "Name": "🔆 Welcome & Introduction",
-      "Status": "",
+      "Status": "10:10am",
       "Highlight": false,
       "Notable": true
     },
@@ -19,7 +19,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:05AM",
       "Name": "🇺🇸 Presentation of the Flags & 📣 BAFL Cheer",
-      "Status": "",
+      "Status": "10:15am",
       "Highlight": false,
       "Notable": false
     },
@@ -27,7 +27,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:10AM",
       "Name": "🧑‍⚖️ Introduction of Judges",
-      "Status": "",
+      "Status": "10:21am",
       "Highlight": false,
       "Notable": false
     },
@@ -43,7 +43,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:15AM",
       "Name": "Texas City Stingrays",
-      "Status": "",
+      "Status": "10:29am",
       "Highlight": false,
       "Notable": false
     },
@@ -51,7 +51,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:30AM",
       "Name": "Santa Fe Braves",
-      "Status": "",
+      "Status": "10:38am",
       "Highlight": false,
       "Notable": false
     },
@@ -59,7 +59,7 @@
       "Group": "Cheer",
       "ScheduledStart": "10:45AM",
       "Name": "La Marque Chargers",
-      "Status": "",
+      "Status": "10:52am",
       "Highlight": false,
       "Notable": false
     },
@@ -67,7 +67,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:00AM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "11:02am",
       "Highlight": false,
       "Notable": true
     },
@@ -75,7 +75,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:05AM",
       "Name": "Manvel Texans",
-      "Status": "",
+      "Status": "11:14am",
       "Highlight": false,
       "Notable": false
     },
@@ -83,7 +83,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:20AM",
       "Name": "Brazosport Longhorns",
-      "Status": "",
+      "Status": "11:25am",
       "Highlight": false,
       "Notable": false
     },
@@ -91,7 +91,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:35AM",
       "Name": "Bay Area Buccaneers",
-      "Status": "",
+      "Status": "11:33am",
       "Highlight": false,
       "Notable": false
     },
@@ -99,7 +99,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:50AM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "11:42am",
       "Highlight": false,
       "Notable": true
     },
@@ -107,7 +107,7 @@
       "Group": "Cheer",
       "ScheduledStart": "11:55AM",
       "Name": "Pearland Patriots",
-      "Status": "",
+      "Status": "11:53am",
       "Highlight": false,
       "Notable": false
     },
@@ -115,7 +115,7 @@
       "Group": "Cheer",
       "ScheduledStart": "12:10PM",
       "Name": "Pearland Texans",
-      "Status": "",
+      "Status": "12:07pm",
       "Highlight": false,
       "Notable": false
     },
@@ -123,7 +123,7 @@
       "Group": "Cheer",
       "ScheduledStart": "12:25PM",
       "Name": "Angleton Wildcats",
-      "Status": "",
+      "Status": "12:17pm",
       "Highlight": false,
       "Notable": false
     },
@@ -131,7 +131,7 @@
       "Group": "Cheer",
       "ScheduledStart": "12:40PM",
       "Name": "☕️ 15m BREAK",
-      "Status": "",
+      "Status": "12:27pm",
       "Highlight": false,
       "Notable": true
     },
@@ -147,7 +147,7 @@
       "Group": "Cheer",
       "ScheduledStart": "12:55PM",
       "Name": "Dickinson Gators",
-      "Status": "",
+      "Status": "12:58pm",
       "Highlight": false,
       "Notable": false
     },
@@ -155,7 +155,7 @@
       "Group": "Cheer",
       "ScheduledStart": "1:10PM",
       "Name": "Sagemont Cowboys",
-      "Status": "",
+      "Status": "1:11pm",
       "Highlight": false,
       "Notable": false
     },
@@ -163,7 +163,7 @@
       "Group": "Cheer",
       "ScheduledStart": "1:25PM",
       "Name": "Hitchcock Red Raiders",
-      "Status": "",
+      "Status": "1:24pm",
       "Highlight": false,
       "Notable": false
     },
@@ -171,7 +171,7 @@
       "Group": "Cheer",
       "ScheduledStart": "1:40PM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "1:35pm",
       "Highlight": false,
       "Notable": true
     },
@@ -179,7 +179,7 @@
       "Group": "Cheer",
       "ScheduledStart": "1:45PM",
       "Name": "League City 49ers",
-      "Status": "",
+      "Status": "1:46pm",
       "Highlight": false,
       "Notable": false
     },
@@ -187,7 +187,7 @@
       "Group": "Cheer",
       "ScheduledStart": "2:00PM",
       "Name": "La Porte Texans",
-      "Status": "",
+      "Status": "1:57pm",
       "Highlight": false,
       "Notable": false
     },
@@ -195,7 +195,7 @@
       "Group": "Cheer",
       "ScheduledStart": "2:15PM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "2:08pm",
       "Highlight": false,
       "Notable": true
     },
@@ -211,7 +211,7 @@
       "Group": "Cheer",
       "ScheduledStart": "2:20PM",
       "Name": "Pearland Hurricanes",
-      "Status": "",
+      "Status": "2:28pm",
       "Highlight": false,
       "Notable": false
     },
@@ -219,7 +219,7 @@
       "Group": "Cheer",
       "ScheduledStart": "2:35PM",
       "Name": "Pasadena Panthers",
-      "Status": "",
+      "Status": "2:37pm",
       "Highlight": false,
       "Notable": false
     },
@@ -227,7 +227,7 @@
       "Group": "Cheer",
       "ScheduledStart": "2:50PM",
       "Name": "Magnolia Park Sharks",
-      "Status": "",
+      "Status": "2:50pm",
       "Highlight": false,
       "Notable": false
     },
@@ -235,7 +235,7 @@
       "Group": "Cheer",
       "ScheduledStart": "3:05PM",
       "Name": "East End Eagles",
-      "Status": "",
+      "Status": "3:09pm",
       "Highlight": false,
       "Notable": false
     },
@@ -243,7 +243,7 @@
       "Group": "Cheer",
       "ScheduledStart": "3:20PM",
       "Name": "☕️ 20m BREAK, start Mascots",
-      "Status": "",
+      "Status": "3:25pm",
       "Highlight": false,
       "Notable": true
     },
@@ -251,7 +251,7 @@
       "Group": "Mascot",
       "ScheduledStart": "3:20PM",
       "Name": "☕️ 20m BREAK, start Mascots",
-      "Status": "",
+      "Status": "3:25pm",
       "Highlight": false,
       "Notable": true
     },
@@ -259,7 +259,7 @@
       "Group": "Mascot",
       "ScheduledStart": "3:40PM",
       "Name": "Texas City Stingrays",
-      "Status": "",
+      "Status": "4:05pm",
       "Highlight": false,
       "Notable": false
     },
@@ -267,7 +267,7 @@
       "Group": "Mascot",
       "ScheduledStart": "3:50PM",
       "Name": "Santa Fe Braves",
-      "Status": "",
+      "Status": "4:15pm",
       "Highlight": false,
       "Notable": false
     },
@@ -275,7 +275,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:00PM",
       "Name": "La Marque Chargers",
-      "Status": "",
+      "Status": "4:23pm",
       "Highlight": false,
       "Notable": false
     },
@@ -283,7 +283,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:10PM",
       "Name": "Manvel Texans",
-      "Status": "",
+      "Status": "4:30pm",
       "Highlight": false,
       "Notable": false
     },
@@ -291,7 +291,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:20PM",
       "Name": "Bay Area Buccaneers",
-      "Status": "",
+      "Status": "4:37pm",
       "Highlight": false,
       "Notable": false
     },
@@ -299,7 +299,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:30PM",
       "Name": "Pearland Patriots",
-      "Status": "",
+      "Status": "4:42pm",
       "Highlight": false,
       "Notable": false
     },
@@ -307,7 +307,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:40PM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "4:49pm",
       "Highlight": false,
       "Notable": true
     },
@@ -315,7 +315,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:45PM",
       "Name": "Pearland Texans",
-      "Status": "",
+      "Status": "5:04pm",
       "Highlight": false,
       "Notable": false
     },
@@ -323,7 +323,7 @@
       "Group": "Mascot",
       "ScheduledStart": "4:55PM",
       "Name": "Angleton Wildcats",
-      "Status": "",
+      "Status": "5:13pm",
       "Highlight": false,
       "Notable": false
     },
@@ -331,7 +331,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:05PM",
       "Name": "Dickinson Gators",
-      "Status": "",
+      "Status": "5:20pm",
       "Highlight": false,
       "Notable": false
     },
@@ -339,7 +339,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:15PM",
       "Name": "Sagemont Cowboys",
-      "Status": "",
+      "Status": "5:27pm",
       "Highlight": false,
       "Notable": false
     },
@@ -347,7 +347,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:25PM",
       "Name": "Hitchcock Red Raiders",
-      "Status": "",
+      "Status": "5:39pm",
       "Highlight": false,
       "Notable": false
     },
@@ -355,7 +355,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:35PM",
       "Name": "☕️ 5m BREAK",
-      "Status": "",
+      "Status": "5:46pm",
       "Highlight": false,
       "Notable": true
     },
@@ -363,7 +363,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:40PM",
       "Name": "League City 49ers",
-      "Status": "",
+      "Status": "6:11pm",
       "Highlight": false,
       "Notable": false
     },
@@ -371,7 +371,7 @@
       "Group": "Mascot",
       "ScheduledStart": "5:50PM",
       "Name": "La Porte Texans",
-      "Status": "",
+      "Status": "6:18pm",
       "Highlight": false,
       "Notable": false
     },
@@ -379,7 +379,7 @@
       "Group": "Mascot",
       "ScheduledStart": "6:00PM",
       "Name": "Pearland Hurricanes",
-      "Status": "",
+      "Status": "6:29pm",
       "Highlight": false,
       "Notable": false
     },
@@ -387,7 +387,7 @@
       "Group": "Mascot",
       "ScheduledStart": "6:10PM",
       "Name": "Pasadena Panthers",
-      "Status": "",
+      "Status": "6:34pm",
       "Highlight": false,
       "Notable": false
     },
@@ -395,7 +395,7 @@
       "Group": "Mascot",
       "ScheduledStart": "6:20PM",
       "Name": "Magnolia Park Sharks",
-      "Status": "",
+      "Status": "6:46pm",
       "Highlight": false,
       "Notable": false
     },
@@ -403,7 +403,7 @@
       "Group": "Mascot",
       "ScheduledStart": "6:30PM",
       "Name": "East End Eagles",
-      "Status": "",
+      "Status": "7:04pm",
       "Highlight": false,
       "Notable": false
     },
@@ -411,7 +411,7 @@
       "Group": "Mascot",
       "ScheduledStart": "6:55PM",
       "Name": "Teams Return",
-      "Status": "",
+      "Status": "7:20pm",
       "Highlight": false,
       "Notable": false
     },
@@ -419,7 +419,7 @@
       "Group": "Mascot",
       "ScheduledStart": "7:10PM",
       "Name": "🏆 Awards Ceremony",
-      "Status": "",
+      "Status": "7:37pm",
       "Highlight": false,
       "Notable": true
     }

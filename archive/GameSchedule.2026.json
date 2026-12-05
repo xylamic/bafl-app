@@ -1,6 +1,6 @@
 {
   "Title": "2026 Schedule",
-  "Message": "Week 10 updated. Playoff Round 1 schedule posted.",
+  "Message": "Super Bowl is today!",
   "Weeks": [
     {
       "Week": "Week 1",
@@ -1138,25 +1138,25 @@
           "Home": "Pasadena Panthers",
           "Away": "Seniors",
           "IsNeutral": false,
-          "Details": "Sam Rayburn High School",
+          "Details": "Sam Rayburn High School - 2220 Pasadena Blvd, Pasadena, TX 77502",
           "Scores": [
             { "Level": "Pw: Angleton vs Pasadena", "Score": "8:00am" },
             { "Level": "Dickinson vs Manvel", "Score": "9:30am" },
             { "Level": "League City vs Magnolia Park", "Score": "11:30am" },
             { "Level": "La Porte vs Bay Area", "Score": "1:30pm" },
-            { "Level": "Pearland T vs AW/PP", "Score": "3:30pm" }
+            { "Level": "Pearland T vs Pearland P", "Score": "3:30pm" }
           ]
         },
         {
           "Home": "Texas City Stingrays",
           "Away": "Juniors",
           "IsNeutral": false,
-          "Details": "Carlos Garza Sports Complex",
+          "Details": "Carlos Garza Sports Complex - 3300 Magnolia Ave, Texas City, TX 77590",
           "Scores": [
             { "Level": "Pw: Hitchcock vs La Marque", "Score": "8:00am" },
             { "Level": "Manvel vs La Marque", "Score": "9:30am" },
             { "Level": "Sagemont vs League City", "Score": "11:30am" },
-            { "Level": "Bay Area vs DG/PH", "Score": "1:30pm" },
+            { "Level": "Bay Area vs Pearland H", "Score": "1:30pm" },
             { "Level": "Texas City vs Hitchcock", "Score": "3:30pm" }
           ]
         },
@@ -1164,26 +1164,77 @@
           "Home": "Pearland Patriots",
           "Away": "Sophomores",
           "IsNeutral": false,
-          "Details": "Pearland Dads Club",
+          "Details": "Pearland Dads Club - 6614 Fite Rd, Pearland, TX 77584",
           "Scores": [
             { "Level": "Pw: Pearland H vs Bay Area", "Score": "8:00am" },
-            { "Level": "2 Seed vs 7 Seed", "Score": "9:30am" },
-            { "Level": "1 Seed vs 8 Seed", "Score": "11:30am" },
-            { "Level": "3 Seed vs 6 Seed", "Score": "1:30pm" },
-            { "Level": "4 Seed vs 5 Seed", "Score": "3:30pm" }
+            { "Level": "League City vs La Marque", "Score": "9:30am" },
+            { "Level": "Hitchcock vs Pearland T", "Score": "11:30am" },
+            { "Level": "Pasadena vs Pearland H", "Score": "1:30pm" },
+            { "Level": "Angleton vs Dickinson", "Score": "3:30pm" }
           ]
         },
         {
           "Home": "Dickinson Gators",
           "Away": "Freshmen",
           "IsNeutral": false,
-          "Details": "McAdams Junior High School",
+          "Details": "McAdams Junior High School - 11415 Hughes Rd, Dickinson, TX 77539",
           "Scores": [
             { "Level": "Pw: Santa Fe vs Manvel", "Score": "8:00am" },
             { "Level": "League City vs Pasadena", "Score": "9:30am" },
             { "Level": "Manvel vs Pearland T", "Score": "11:30am" },
             { "Level": "Texas City vs Angleton", "Score": "1:30pm" },
             { "Level": "Pearland P vs Hitchcock", "Score": "3:30pm" }
+          ]
+        }
+      ]
+    },
+    {
+      "Week": "Super Bowl - Challenger Stadium",
+      "Date": "2026-12-05",
+      "Matchups": [
+        {
+          "Home": "Hitchcock Red Raiders",
+          "Away": "Angleton Wildcats",
+          "IsNeutral": true,
+          "Details": "Peewee",
+          "Scores": [
+            { "Level": "8:00am", "Score": "TBA" }
+          ]
+        },
+        {
+          "Home": "Manvel Texans",
+          "Away": "League City 49ers",
+          "IsNeutral": true,
+          "Details": "Freshmen",
+          "Scores": [
+            { "Level": "9:30am", "Score": "TBA" }
+          ]
+        },
+        {
+          "Home": "Pasadena Panthers",
+          "Away": "Hitchcock Red Raiders",
+          "IsNeutral": true,
+          "Details": "Sophomores",
+          "Scores": [
+            { "Level": "11:30am", "Score": "TBA" }
+          ]
+        },
+        {
+          "Home": "Manvel Texans",
+          "Away": "Bay Area Buccaneers",
+          "IsNeutral": true,
+          "Details": "Juniors",
+          "Scores": [
+            { "Level": "1:30pm", "Score": "TBA" }
+          ]
+        },
+        {
+          "Home": "La Porte Texans",
+          "Away": "Pearland Texans",
+          "IsNeutral": true,
+          "Details": "Seniors",
+          "Scores": [
+            { "Level": "3:30pm", "Score": "TBA" }
           ]
         }
       ]
